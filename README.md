@@ -1,6 +1,6 @@
 ﻿# MeshCentral Lab Setup
 
-A self-hosted **MeshCentral** server and agent setup for remote device management and monitoring, including network and firewall configuration. This lab demonstrates real-world system administration skills using a master/slave architecture where the server machine runs MeshCentral and manages remote client machines via a web browser interface.
+A self-hosted **MeshCentral** server and agent setup for remote device management and monitoring, including network and firewall configuration. This lab demonstrates real-world system administration skills using a centralized server with distributed agents architecture where the server machine runs MeshCentral and manages remote client machines via a web browser interface.
 
 ---
 
